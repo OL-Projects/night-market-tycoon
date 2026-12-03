@@ -11,6 +11,10 @@
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
+// Vermilion Yard hands in two things the starter did not: the entry's own README head (MIT, the
+// competition's three badges) is written beside it, and every refusal buildDossier can make is
+// printed at once instead of one at a time, so a broken entry is readable locally in one run.
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
